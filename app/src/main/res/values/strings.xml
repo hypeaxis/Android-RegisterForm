@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">LifeCycle</string>
+    <string name="first_name">First Name</string>
+    <string name="last_name">Last Name</string>
+    <string name="gender">Gender</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="birthday">Birthday</string>
+    <string name="select">Select</string>
+    <string name="address">Address</string>
+    <string name="email">Email</string>
+    <string name="terms">I agree to Terms of Use</string>
+    <string name="register">Register</string>
+    <string name="lifecycle">LifeCycle</string>
+</resources>
